@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     csharp-language-server = {
-      url = "github:alsi-lawr/csharp-language-server/perf/shared-analyzer-diagnostics-a4-002";
+      url = "git+file:///home/alex/dev/csharp-language-server";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
