@@ -1,6 +1,5 @@
 {
   pkgs,
-  csharp-language-server,
   dotnet-workspace-explorer,
   dotnet-package-explorer,
   ...
@@ -8,7 +7,6 @@
 
 let
   system = pkgs.stdenv.hostPlatform.system;
-  csharpLanguageServer = csharp-language-server.packages.${system}.csharp-ls;
   dotnetWorkspaceExplorer = dotnet-workspace-explorer.packages.${system}.default;
   dotnetPackageExplorer = dotnet-package-explorer.packages.${system}.default;
 
@@ -23,7 +21,7 @@ in
 {
   home.packages = with pkgs; [
     centralisedPackageConverter
-    csharpLanguageServer
+    csharp-ls
     csharpier
     dotnet-ef
     dotnetWorkspaceExplorer

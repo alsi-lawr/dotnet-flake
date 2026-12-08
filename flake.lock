@@ -1,25 +1,5 @@
 {
   "nodes": {
-    "csharp-language-server": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1788820916,
-        "narHash": "sha256-RCHOl/nOBMCigNdstIFoML8Vd+qWzEgtrj9Hbn+odZY=",
-        "ref": "refs/heads/perf/shared-analyzer-diagnostics-a4-002",
-        "rev": "f6de89381f8c826459abc6ac7c3db103535aa7b8",
-        "revCount": 1351,
-        "type": "git",
-        "url": "file:///home/alex/dev/csharp-language-server"
-      },
-      "original": {
-        "type": "git",
-        "url": "file:///home/alex/dev/csharp-language-server"
-      }
-    },
     "dotnet-package-explorer": {
       "inputs": {
         "nixpkgs": [
@@ -30,15 +10,17 @@
       "locked": {
         "lastModified": 1786657835,
         "narHash": "sha256-yk2pmbqe+7LG2Q4NwF8j3oAYqPMTTfK6MRtteG0Zy5M=",
-        "ref": "refs/heads/master",
+        "ref": "master",
         "rev": "30e1ad95c8ad24908ec44d6e5e3ac9161b6e09b8",
         "revCount": 58,
         "type": "git",
-        "url": "file:///home/alex/dev/dotnet-package-explorer"
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-package-explorer.git"
       },
       "original": {
+        "ref": "master",
+        "rev": "30e1ad95c8ad24908ec44d6e5e3ac9161b6e09b8",
         "type": "git",
-        "url": "file:///home/alex/dev/dotnet-package-explorer"
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-package-explorer.git"
       }
     },
     "dotnet-workspace-explorer": {
@@ -50,15 +32,17 @@
       "locked": {
         "lastModified": 1786657764,
         "narHash": "sha256-QCJKO+11ub3meowruV3WNx37Q0OssQ+mt/goJglF6HM=",
-        "ref": "refs/heads/master",
+        "ref": "master",
         "rev": "34cfb957a62dc44ab12d61db895794a9a1873dd5",
         "revCount": 222,
         "type": "git",
-        "url": "file:///home/alex/dev/dotnet-workspace-explorer"
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-workspace-explorer.git"
       },
       "original": {
+        "ref": "master",
+        "rev": "34cfb957a62dc44ab12d61db895794a9a1873dd5",
         "type": "git",
-        "url": "file:///home/alex/dev/dotnet-workspace-explorer"
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-workspace-explorer.git"
       }
     },
     "nixpkgs": {
@@ -79,7 +63,6 @@
     },
     "root": {
       "inputs": {
-        "csharp-language-server": "csharp-language-server",
         "dotnet-package-explorer": "dotnet-package-explorer",
         "dotnet-workspace-explorer": "dotnet-workspace-explorer",
         "nixpkgs": "nixpkgs"
@@ -95,15 +78,17 @@
       "locked": {
         "lastModified": 1786657281,
         "narHash": "sha256-Nv4YxdqAWIVCLSzsOSL+o/sW6/IXaAZ0K52Sk9H2Ebo=",
-        "owner": "alsi-lawr",
-        "repo": "dotnet-workspace-explorer",
+        "ref": "master",
         "rev": "820530310becaf2b7530aba9fbc3215ae1256cbe",
-        "type": "github"
+        "revCount": 221,
+        "type": "git",
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-workspace-explorer.git"
       },
       "original": {
-        "owner": "alsi-lawr",
-        "repo": "dotnet-workspace-explorer",
-        "type": "github"
+        "ref": "master",
+        "rev": "820530310becaf2b7530aba9fbc3215ae1256cbe",
+        "type": "git",
+        "url": "ssh://git@github.com/alsi-lawr/dotnet-workspace-explorer.git"
       }
     }
   },
